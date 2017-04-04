@@ -1,5 +1,0 @@
-- [Abstract Factory](../blob/master/DesignPatternSamples/CreationalPatterns.AbstractFactory)
-- Builder
-- Factory Method
-- Prototype
-- Singleton
